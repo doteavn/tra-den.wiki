@@ -23,4 +23,4 @@ Mặc dù các loại trà sau khi lên men (pu-erh) đã được biết đến
 
 Điều gây ấn tượng nhất cho **người phương Tây về trà đen** không chỉ là hương vị mạnh mẽ mà trà sản xuất mà còn cải thiện tuổi thọ của lá theo thời gian. Và, khi nhu cầu của người Anh đối với trà đen tăng lên, thì những lỗ hổng trong túi của họ khi họ đấu tranh để trả tiền cho kho báu chè của họ trong một thị trường đang bị người Hà Lan đánh mất độc quyền. Điều này đã thúc đẩy các thương gia Anh tìm kiếm những con đường khác để mua trà đen. Sau một vài lần thất bại, họ phát hiện ra một chi khác của cây camellia sinensis (camellia sinensis assamica) có thể được trồng bằng máy ở Ấn Độ, cho năng suất cao hơn với lợi nhuận cao hơn, do đó thúc đẩy ngành chè miền Tây lên một tầm cao mới và định hình lại nhận thức của chúng ta về tầm quan trọng của trà đen ngày nay tham khảo: [https://tradotea.wordpress.com/2017/11/07/tra-den-la-gi/](https://tradotea.wordpress.com/2017/11/07/tra-den-la-gi/)
 
-Theo Do tea
+Theo [do tea](https://dotea.vn)
