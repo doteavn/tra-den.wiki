@@ -1,4 +1,4 @@
-# Trà đen là gì
+## Trà đen là gì
 
 **Trà đen**, còn được gọi là "**trà đỏ**" ở Trung Quốc vì truyền thống màu đỏ, đặc biệt là do nó được tạo thành từ hai dạng khác nhau của cây camellia sinensis: camellia sinensis sinensis và camellia sinensis assamica. Camellia Sinensis Sinensis có lá ngắn hơn và chủ yếu được sử dụng ở Trung Quốc và các nước Đông Nam Á khác. Camellia Sinensis Assamica có lá lớn hơn và được sử dụng ở các vùng của Ấn Độ và Sri Lanka. Chè đen khô bị oxy hóa 100%, làm cho chúng có **màu đen**, do đó thu được tên của nó. Mặc dù phương pháp được sản xuất khác nhau giữa các vùng, nhưng quy trình này luôn bao gồm việc héo, lăn, oxy hóa và làm khô.
 ![trà đen là gì](https://dotea.vn/data/upload/Tin%20tuc/Tra-den-la-gi(1).jpg)
